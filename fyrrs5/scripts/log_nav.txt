@@ -1,0 +1,294 @@
+
+=INFO REPORT==== 30-Apr-2026::18:33:27 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:30 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:33 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:34 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:36 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:39 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:42 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:45 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:46 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:48 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:51 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:54 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:57 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:58 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:00 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:03 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:06 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:09 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:10 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:12 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:15 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:18 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:21 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:22 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:24 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:27 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=ERROR REPORT==== 30-Apr-2026::18:34:28 ===
+** Generic server nav_worker2 terminating 
+** Last message in was {compute_route,{0,0},{3,4}}
+** When Server state == nav_route_lib
+** Reason for termination ==
+** {badarith,[{nav_route_lib,build_route,2,
+                             [{file,"nav_route_lib.erl"},{line,5}]},
+              {nav_worker,handle_call,3,[{file,"nav_worker.erl"},{line,28}]},
+              {gen_server,try_handle_call,4,
+                          [{file,"gen_server.erl"},{line,2470}]},
+              {gen_server,handle_msg,3,[{file,"gen_server.erl"},{line,2499}]},
+              {proc_lib,init_p_do_apply,3,
+                        [{file,"proc_lib.erl"},{line,333}]}]}
+** Client <0.90.0> stacktrace
+** [{gen,do_call,4,[{file,"gen.erl"},{line,262}]},
+    {gen_server,call,2,[{file,"gen_server.erl"},{line,1217}]},
+    {erl_eval,do_apply,7,[{file,"erl_eval.erl"},{line,924}]},
+    {shell,exprs,7,[{file,"shell.erl"},{line,968}]},
+    {shell,eval_exprs,7,[{file,"shell.erl"},{line,924}]},
+    {shell,eval_loop,4,[{file,"shell.erl"},{line,909}]}]
+
+=INFO REPORT==== 30-Apr-2026::18:34:30 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:33 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:34 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:36 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:44 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:49 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=ERROR REPORT==== 30-Apr-2026::18:34:52 ===
+Loading of /Users/oshurkov_nikita/IdeaProjects/fyrrs5/scripts/../out/production/fyrrs5/nav_worker.beam failed: not_purged
+
+=INFO REPORT==== 30-Apr-2026::18:34:54 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:59 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:04 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:04 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:05 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:05 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:06 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:06 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:07 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:09 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:10 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:12 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:15 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:18 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:21 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:22 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:24 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:27 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:30 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:33 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:34 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:36 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:39 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:42 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:45 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:46 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:48 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:51 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:54 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:57 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:58 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:00 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:03 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:06 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:09 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:10 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:12 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:15 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:18 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:21 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:22 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:24 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:27 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:30 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:33 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:34 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:36 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:39 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:42 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:45 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:46 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:48 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:51 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:54 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:57 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:58 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to bin provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:37:00 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:37:03 ===
+[navigator 'nav@MacBook-Air-Osurkov'] Route to trash provided to 'nav@MacBook-Air-Osurkov'

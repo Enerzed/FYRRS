@@ -1,0 +1,1226 @@
+
+=INFO REPORT==== 30-Apr-2026::18:32:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:32:31 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:32:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:32:34 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:32:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:32:37 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:32:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:32:40 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:32:40 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:40 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:42 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:42 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:42 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:32:43 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:32:45 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:45 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:45 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:32:46 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:32:48 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:48 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:48 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:32:49 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:32:51 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:51 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:51 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:32:52 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:32:52 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:52 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:32:55 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:32:57 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:57 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:32:57 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:32:58 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:00 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:00 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:00 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:01 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:03 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:03 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:03 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:33:04 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:33:04 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:04 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:07 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:09 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:09 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:09 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:10 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:12 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:12 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:12 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:13 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:15 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:15 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:15 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:33:16 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:33:16 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:16 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:18 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:18 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:18 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:19 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:21 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:21 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:21 ===
+[robot 'robot@MacBook-Air-Osurkov'] Route trash error {error,
+                                                       {{nodedown,
+                                                         'nav@MacBook-Air-Osurkov'},
+                                                        {gen_server,call,
+                                                         [{nav_server,
+                                                           'nav@MacBook-Air-Osurkov'},
+                                                          {route,trash},
+                                                          5000]}}}
+
+=INFO REPORT==== 30-Apr-2026::18:33:24 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:24 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:24 ===
+[robot 'robot@MacBook-Air-Osurkov'] Route trash error {error,
+                                                       {{nodedown,
+                                                         'nav@MacBook-Air-Osurkov'},
+                                                        {gen_server,call,
+                                                         [{nav_server,
+                                                           'nav@MacBook-Air-Osurkov'},
+                                                          {route,trash},
+                                                          5000]}}}
+
+=INFO REPORT==== 30-Apr-2026::18:33:27 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:27 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:27 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:28 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:31 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:33:34 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:33:34 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:34 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:37 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:40 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:42 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:42 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:42 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:43 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:45 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:45 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:45 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:33:46 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:33:46 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:46 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:48 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:48 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:48 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:49 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:51 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:51 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:51 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:52 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:33:55 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:33:57 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:57 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:57 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:33:58 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:33:58 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:33:58 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:00 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:00 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:00 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:34:01 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:34:03 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:03 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:03 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:34:04 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:34:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:34:07 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:34:09 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:09 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:09 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:34:10 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:34:10 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:10 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:12 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:12 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:12 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:34:13 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:34:15 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:15 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:15 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:34:16 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:34:18 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:18 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:18 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:34:19 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:34:21 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:21 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:21 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:34:22 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:34:22 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:22 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:24 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:24 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:24 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:34:25 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:34:27 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:27 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:27 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:34:28 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:34:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:34:31 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:34:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:34:34 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:34:34 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:34 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:34:37 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:34:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:44 ===
+[robot 'robot@MacBook-Air-Osurkov'] Route trash error {error,timeout}
+
+=INFO REPORT==== 30-Apr-2026::18:34:44 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:44 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:49 ===
+[robot 'robot@MacBook-Air-Osurkov'] Route trash error {error,timeout}
+
+=INFO REPORT==== 30-Apr-2026::18:34:49 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:49 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Route trash error {error,timeout}
+
+=INFO REPORT==== 30-Apr-2026::18:34:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:59 ===
+[robot 'robot@MacBook-Air-Osurkov'] Route trash error {error,timeout}
+
+=INFO REPORT==== 30-Apr-2026::18:34:59 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:34:59 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:04 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:04 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:04 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:04 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:04 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:05 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:05 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:05 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:05 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:35:05 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:35:05 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:05 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:07 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:07 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:07 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:07 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:07 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:09 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:09 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:09 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:35:10 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:35:10 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:10 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:12 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:12 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:12 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:13 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:15 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:15 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:15 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:16 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:18 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:18 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:18 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:19 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:21 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:21 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:21 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:35:22 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:35:22 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:22 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:24 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:24 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:24 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:25 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:27 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:27 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:27 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:28 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:31 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:35:34 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:35:34 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:34 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:37 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:40 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:42 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:42 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:42 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:43 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:45 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:45 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:45 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:35:46 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:35:46 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:46 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:48 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:48 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:48 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:49 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:51 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:51 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:51 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:52 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:35:55 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:35:57 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:57 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:57 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:35:58 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:35:58 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:35:58 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:00 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:00 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:00 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:01 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:03 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:03 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:03 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:04 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:06 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:07 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:09 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:09 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:09 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:36:10 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:36:10 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:10 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:12 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:12 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:12 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:13 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:15 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:15 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:15 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:16 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:18 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:18 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:18 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:19 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:21 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:21 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:21 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:36:22 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:36:22 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:22 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:24 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:24 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:24 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:25 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:27 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:27 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:27 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:28 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:30 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:31 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:33 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:36:34 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:36:34 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:34 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:36 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:37 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:39 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:40 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:42 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:42 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:42 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:43 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:45 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:45 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:45 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:36:46 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:36:46 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:46 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:48 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:48 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:48 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:49 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:51 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:51 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:51 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:52 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:54 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:36:55 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:36:57 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:57 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:57 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=WARNING REPORT==== 30-Apr-2026::18:36:58 ===
+[bag 'robot@MacBook-Air-Osurkov'] Bag is full! Notifying robot
+
+=INFO REPORT==== 30-Apr-2026::18:36:58 ===
+[robot 'robot@MacBook-Air-Osurkov'] Going to bin 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:36:58 ===
+[robot 'robot@MacBook-Air-Osurkov'] At bin, emptying bag 'bag@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:37:00 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:37:00 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:37:00 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:37:01 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []
+
+=INFO REPORT==== 30-Apr-2026::18:37:03 ===
+[robot 'robot@MacBook-Air-Osurkov'] Received trash 'robot@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:37:03 ===
+[robot 'robot@MacBook-Air-Osurkov'] Requesting route to trash 'nav@MacBook-Air-Osurkov'
+
+=INFO REPORT==== 30-Apr-2026::18:37:03 ===
+[robot 'robot@MacBook-Air-Osurkov'] Got route to trash []
+
+=INFO REPORT==== 30-Apr-2026::18:37:04 ===
+[robot 'robot@MacBook-Air-Osurkov'] Trash put ok []

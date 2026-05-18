@@ -1,0 +1,264 @@
+
+=INFO REPORT==== 30-Apr-2026::18:32:31 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:32:34 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:32:37 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:32:40 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:32:43 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:32:46 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:32:49 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:32:52 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:32:55 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:32:58 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:01 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:04 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:07 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:10 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:13 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:16 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:19 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:21 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:24 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:28 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:31 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:34 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:37 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:40 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:43 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:46 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:49 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:52 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:55 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:33:58 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:01 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:04 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:07 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:10 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:13 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:16 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:19 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:22 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:25 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:28 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:31 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:34 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:37 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:34:44 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:05 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:06 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:06 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:07 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:07 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:10 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:13 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:16 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:19 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:22 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:25 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:28 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:31 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:34 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:37 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:40 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:43 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:46 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:49 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:52 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:55 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:35:58 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:01 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:04 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:07 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:10 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:13 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:16 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:19 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:22 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:25 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:28 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:31 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:34 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:37 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:40 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:43 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:46 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:49 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:52 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:55 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:36:58 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:37:01 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected
+
+=INFO REPORT==== 30-Apr-2026::18:37:04 ===
+[sensor 'sensor@MacBook-Air-Osurkov'] Trash detected

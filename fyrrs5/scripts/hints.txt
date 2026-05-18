@@ -1,0 +1,7 @@
+gen_server:call(nav_worker1, {compute_route, {0,0}, {3,4}}).
+
+sys:suspend(nav_worker1).
+code:purge(nav_worker).
+code:load_file(nav_worker).
+sys:change_code(nav_worker1, nav_worker, "1", nav_route_lib2).
+sys:resume(nav_worker1).
